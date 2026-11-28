@@ -71,6 +71,18 @@ h2{font-family:Poppins,sans-serif;font-weight:800;font-size:clamp(24px,4vw,34px)
 .tl-item h3{font-family:Poppins,sans-serif;font-weight:700;font-size:19px;margin:0 0 4px}
 .tl-item p{margin:0;color:var(--muted)}
 
+/* scroll progress + yukarı çık */
+.to-top{position:fixed;right:max(20px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));
+  width:52px;height:52px;border-radius:50%;border:0;padding:0;cursor:pointer;z-index:20;
+  display:grid;place-items:center;color:var(--text);font-size:16px;
+  background:conic-gradient(var(--accent) calc(var(--p,0)*1%),var(--line) 0);
+  opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s,transform .25s}
+.to-top::before{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--surface)}
+.to-top i{position:relative;transition:color .2s}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover i{color:var(--accent)}
+
 /* footer */
 footer{padding:56px 0 40px;border-top:1px solid var(--line);text-align:center}
 .social{display:flex;justify-content:center;gap:32px;margin-bottom:28px}
