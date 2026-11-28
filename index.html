@@ -3,12 +3,51 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hamza Danışman</title>
+<title>Hamza Danışman | Oyun ve Yazılım Geliştirici</title>
+<meta name="description" content="Hamza Danışman'ın kişisel sitesi. Unity ile oyun geliştiriyor, C#, Python ve web teknolojileriyle projeler yapıyor. Freelance işlere açık.">
+<meta name="author" content="Hamza Danışman">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#08080b">
+<link rel="canonical" href="https://hamzadanisman.dev/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hamza Danışman">
+<meta property="og:title" content="Hamza Danışman | Oyun ve Yazılım Geliştirici">
+<meta property="og:description" content="Unity ile oyun geliştiriyor, C#, Python ve web teknolojileriyle projeler yapıyor. Freelance işlere açık.">
+<meta property="og:url" content="https://hamzadanisman.dev/">
+<meta property="og:image" content="https://hamzadanisman.dev/image/og-image.png">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hamza Danışman | Oyun ve Yazılım Geliştirici">
+<meta name="twitter:description" content="Unity ile oyun geliştiriyor, C#, Python ve web teknolojileriyle projeler yapıyor. Freelance işlere açık.">
+<meta name="twitter:image" content="https://hamzadanisman.dev/image/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Hamza Danışman",
+  "url": "https://hamzadanisman.dev/",
+  "image": "https://hamzadanisman.dev/image/apple-touch-icon.png",
+  "jobTitle": "Oyun ve yazılım geliştirici",
+  "knowsAbout": ["Unity", "C#", "C++", "Python", "HTML", "CSS", "JavaScript"],
+  "sameAs": [
+    "https://github.com/Why2Salty",
+    "https://whysosaltyy.itch.io/",
+    "https://www.linkedin.com/in/hamza-dan%C4%B1%C5%9Fman-32453241a/"
+  ]
+}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
+<script src="i18n.js" defer></script>
 <link rel="apple-touch-icon" sizes="180x180" href="image/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="image/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="image/favicon-16x16.png">
@@ -18,78 +57,106 @@
 
 <header class="hero" id="hero">
 <div class="wrap">
-<h1><span class="w" style="--i:0">Merhaba,</span> <span class="w" style="--i:1">ben</span> <span class="w name" style="--i:2">Hamza</span><span class="w" style="--i:2">.</span></h1>
-<a class="hero-box" href="#hakkimda"><span>Projelerim</span><i class="fa-solid fa-arrow-down"></i></a>
+<h1><span class="w" style="--i:0" data-i18n="h1a">Merhaba,</span> <span class="w" style="--i:1" data-i18n="h1b">ben</span> <span class="w name" style="--i:2">Hamza</span><span class="w" style="--i:2">.</span></h1>
+<p class="hero-desc" data-i18n="heroDesc">Kod yazıyorum, oyun yapıyorum, bir şeyler öğrenmeye çalışıyorum. Yaptıklarıma aşağıdan bakabilirsin.</p>
+<div class="hero-actions">
+<a class="hero-box filled" href="#hakkimda"><span data-i18n="btnAbout">Hakkımda</span><i class="fa-solid fa-arrow-down"></i></a>
+<a class="hero-box outline" href="#projeler"><span data-i18n="btnProjects">Projelerim</span><i class="fa-solid fa-arrow-down"></i></a>
+</div>
 </div>
 </header>
 
 <nav class="topbar">
 <div class="wrap">
-<a class="brand" href="#hero"><img src="image/apple-touch-icon.png" alt="Hamza Danışman" width="36" height="36"></a>
-<ul><li><a href="#hakkimda">Hakkımda</a></li><li><a href="#projeler">Projelerim</a></li><li><a href="#iletisim">İletişim</a></li></ul>
+<a class="brand" href="#hero"><img src="image/apple-touch-icon.png" alt="Hamza Danışman" width="36" height="36"><span class="brand-name">Hamza Danışman</span></a>
+<div class="nav-right">
+<ul>
+<li><a href="#hakkimda" data-i18n="navAbout">Hakkımda</a></li>
+<li><a href="#projeler" data-i18n="navProjects">Projelerim</a></li>
+<li><a href="#iletisim" data-i18n="navContact">İletişim</a></li>
+</ul>
+<div class="lang-switch" role="group" aria-label="Language">
+<button type="button" data-lang="tr" aria-pressed="true">TR</button>
+<button type="button" data-lang="en" aria-pressed="false">EN</button>
+</div>
+</div>
 </div>
 </nav>
 
 <main>
 <section id="hakkimda"><div class="wrap about">
 <div>
-<h2>Hakkımda</h2>
-<p>Yazılıma ve teknolojiye ilgi duyan, kendini sürekli geliştirmeye çalışan bir öğrenciyim. Yazılım yolculuğuma 2020 yılında Unity ile oyun geliştirerek başladım. Unity, C#, Python ve web teknolojileriyle ilgileniyor; yeni şeyler öğrenmeyi ve fikirlerimi projelere dönüştürmeyi seviyorum.</p>
-<p>Gelecekte yazılım mühendisliği alanında ilerlemeyi ve full-stack developer olmayı hedefliyorum.</p>
-</div>
-<div>
-<h2></h2>
+<h2 data-i18n="aboutTitle">Hakkımda</h2>
+<p data-i18n="aboutText">Yazılıma ve teknolojiye ilgi duyan, kendini sürekli geliştirmeye çalışan bir öğrenciyim. Yazılım yolculuğuma 2020 yılında Unity ile oyun geliştirerek başladım. Çeşitli yazılım dilleri ve web teknolojileriyle ilgileniyor; yeni şeyler öğrenmeyi ve fikirlerimi projelere dönüştürmeyi seviyorum.</p>
 <div class="timeline">
 <div class="tl-item">
-<span class="tl-date">Şu an</span>
-<h3>Lise öğrencisi</h3>
+<span class="tl-date" data-i18n="now">Şu an</span>
+<h3 data-i18n="student">Lise öğrencisi</h3>
 <p>Bahçeşehir Anadolu Lisesi</p>
 </div>
+</div>
+</div>
+<div>
+<h2 data-i18n="skillsTitle">Yeteneklerim</h2>
+<div class="skills">
+<div class="skill"><i class="devicon-csharp-plain colored"></i><span>C#</span></div>
+<div class="skill"><i class="devicon-cplusplus-plain colored"></i><span>C++</span></div>
+<div class="skill"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+<div class="skill"><i class="devicon-html5-plain colored"></i><span>HTML</span></div>
+<div class="skill"><i class="devicon-css3-plain colored"></i><span>CSS</span></div>
+<div class="skill"><i class="devicon-javascript-plain colored"></i><span>JS</span></div>
+<div class="skill wide"><i class="devicon-unity-plain"></i><span>Unity</span></div>
 </div>
 </div>
 </div></section>
 
 <section id="projeler"><div class="wrap">
-<h2>Projelerim</h2>
+<h2 data-i18n="projectsTitle">Projelerim</h2>
 
 <article class="project">
-<div class="shot a"><img src="https://img.itch.zone/aW1nLzI4ODI5NzA4LnBuZw==/315x250%23c/TatwKA.png" alt="Umbra oyunundan ekran görüntüsü" loading="lazy"></div>
+<div class="shot a"><img src="https://img.itch.zone/aW1nLzI4ODI5NzA4LnBuZw==/315x250%23c/TatwKA.png" alt="Umbra oyunundan ekran görüntüsü" data-i18n-alt="umbraAlt" loading="lazy"></div>
 <div>
 <h3>Umbra</h3>
-<p class="meta">Game Jam Projem · 3 gün</p>
-<p>GMTK Game Jam 2026 için yaptığım üçüncü projem. Jam'e geç başladığımdan dolayı 3 günlük sürem vardı. Assetler dışında kod, tasarım ve geri kalan her şey bana ait.</p>
+<p class="meta" data-i18n="umbraMeta">Game Jam Projem · 3 gün</p>
+<p data-i18n="umbraText">GMTK Game Jam 2026 için yaptığım üçüncü projem. Jam'e geç başladığımdan dolayı 3 günlük sürem vardı. Assetler dışında kod, tasarım ve geri kalan her şey bana ait.</p>
 <ul class="tags"><li>Unity</li><li>C#</li></ul>
-<div class="links"><a href="https://whysosaltyy.itch.io/umbra">Itch.io</a></div>
+<div class="links"><a href="https://whysosaltyy.itch.io/umbra"><i class="fa-brands fa-itch-io"></i> Itch.io</a></div>
 </div>
 </article>
-<!--
-<article class="project">
-<div class="shot b">Placeholder</div>
-<div>
-<h3>Oyun Adı 2</h3>
-<p class="meta">Game jam · 48 saat</p>
-<p>Kısa bir açıklama yaz. Tema neydi, neyi kendin yaptın, sonuçta ne öğrendin? Jam sıralaman varsa buraya ekle.</p>
-<ul class="tags"><li>Unity</li><li>C#</li></ul>
-<div class="links"><a href="#">Oyna</a><a href="#">Kaynak kod</a></div>
-</div>
-</article>
--->
 
+</div></section>
+
+<section id="calisalim"><div class="wrap">
+<div class="collab">
+<div>
+<span class="status" data-i18n="workStatus">Freelance işlere açığım</span>
+<h2 data-i18n="workTitle">Birlikte çalışalım mı?</h2>
+<p data-i18n="workText">Yeni projelere ve freelance işlere açığım. Aklınızda bir oyun fikri, bir web sitesi ya da küçük bir yazılım işi varsa gelin konuşalım, birlikte hayata geçirelim.</p>
+<a class="cta-btn" href="mailto:hamzaemirdanisman@gmail.com"><i class="fa-solid fa-envelope"></i><span data-i18n="workBtn">Bana ulaş</span></a>
+</div>
+<div class="langs">
+<h3 data-i18n="langsTitle">Diller</h3>
+<ul>
+<li><i class="fa-solid fa-language"></i><span data-i18n="langTr">Türkçe</span></li>
+<li><i class="fa-solid fa-language"></i><span data-i18n="langEn">İngilizce</span></li>
+</ul>
+</div>
+</div>
 </div></section>
 </main>
 
 <footer id="iletisim">
 <div class="wrap">
 <div class="social">
-<a href="https://www.linkedin.com/in/hamza-dan%C4%B1%C5%9Fman-32453241a/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
 <a href="https://github.com/Why2Salty" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
 <a href="https://whysosaltyy.itch.io/" aria-label="itch.io"><i class="fa-brands fa-itch-io"></i></a>
-<a href="mailto:hamzaemirdanisman@gmail.com" aria-label="E-posta"><i class="fa-solid fa-envelope"></i></a>
+<a href="https://www.linkedin.com/in/hamza-dan%C4%B1%C5%9Fman-32453241a/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+<a href="mailto:hamzaemirdanisman@gmail.com" aria-label="E-posta" data-i18n-label="emailLabel"><i class="fa-solid fa-envelope"></i></a>
 </div>
 <p class="copy">© 2026 Hamza Danışman</p>
 </div>
 </footer>
-<button class="to-top" id="toTop" aria-label="Yukarı çık"><i class="fa-solid fa-arrow-up"></i></button>
+<button class="to-top" id="toTop" aria-label="Yukarı çık" data-i18n-label="topLabel"><i class="fa-solid fa-arrow-up"></i></button>
 
 </body>
 </html>
