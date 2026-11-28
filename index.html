@@ -8,6 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 <link rel="apple-touch-icon" sizes="180x180" href="image/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="image/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="image/favicon-16x16.png">
@@ -68,7 +69,7 @@
 <h3>Oyun Adı 2</h3>
 <p class="meta">Game jam · 48 saat</p>
 <p>Kısa bir açıklama yaz. Tema neydi, neyi kendin yaptın, sonuçta ne öğrendin? Jam sıralaman varsa buraya ekle.</p>
-<ul class="tags"><li>Godot</li><li>GDScript</li></ul>
+<ul class="tags"><li>Unity</li><li>C#</li></ul>
 <div class="links"><a href="#">Oyna</a><a href="#">Kaynak kod</a></div>
 </div>
 </article>
@@ -90,23 +91,5 @@
 </footer>
 <button class="to-top" id="toTop" aria-label="Yukarı çık"><i class="fa-solid fa-arrow-up"></i></button>
 
-<script>
-(function(){
-  var b=document.getElementById('toTop');
-  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function update(){
-    var h=document.documentElement.scrollHeight-window.innerHeight;
-    var p=h>0?Math.min(100,Math.max(0,window.scrollY/h*100)):0;
-    b.style.setProperty('--p',p.toFixed(1));
-    b.classList.toggle('show',window.scrollY>300);
-  }
-  window.addEventListener('scroll',update,{passive:true});
-  window.addEventListener('resize',update);
-  update();
-  b.addEventListener('click',function(){
-    window.scrollTo({top:0,behavior:reduce?'auto':'smooth'});
-  });
-})();
-</script>
 </body>
 </html>
